@@ -1,0 +1,30 @@
+.hamburger {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    position: relative;
+}
+
+.hamburger span {
+    position: absolute;
+    right: 0;
+    width: 20px;
+    height: 2px;
+    background-color: #161641;
+    border-radius: 12px;
+}
+
+.hamburger span:nth-child(1) {
+    top: 18px;
+    left: 15px;
+}
+
+.hamburger span:nth-child(2) {
+    left: 15px;
+    top: 24px;
+}
+
+.hamburger span:nth-child(3) {
+    left: 15px;
+    top: 30px;
+}
